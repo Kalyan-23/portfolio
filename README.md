@@ -1,44 +1,41 @@
 # Krishna Kalyan Allampalli
 
-[Visit my portfolio](https://krishna-kalyan.krishna-kaly-6516.chatgpt.site/) · [Explore the demos](https://krishna-kalyan.krishna-kaly-6516.chatgpt.site/#projects) · [Get in touch](https://krishna-kalyan.krishna-kaly-6516.chatgpt.site/#contact)
+[Portfolio](https://kalyan-23.github.io/portfolio/) · [Projects](https://kalyan-23.github.io/portfolio/#projects) · [Résumé](https://kalyan-23.github.io/portfolio/Krishna-Kalyan-Allampalli-Resume.pdf) · [Contact](https://kalyan-23.github.io/portfolio/#contact)
 
-[![Krishna Kalyan Allampalli, software developer](worker/assets/portfolio.jpg)](https://krishna-kalyan.krishna-kaly-6516.chatgpt.site/)
+[![Krishna Kalyan Allampalli, software developer](portfolio.jpg)](https://kalyan-23.github.io/portfolio/)
 
-I build full-stack applications and machine learning tools. This site lets you try the decisions behind eight of my projects, from preventing duplicate seat reservations to measuring the impact of low-rank adapters.
+I build full-stack applications and machine learning tools. This portfolio lets you explore eight of my projects through interactive browser demos.
 
-## Try it out
+## Try a demo
 
-- **Finance NLP** — Explore the results of our Mistral 7B sentiment evaluation and change the LoRA rank to estimate adapter size.
-- **Godavari Travels** — Choose a seat and see how the reservation state changes.
-- **Text Summarizer** — Compare the sentences that four ranking methods select from a passage.
-- **RoundCue** — Practice an interview answer and compare takes in your browser.
+| Project | What you can do |
+| --- | --- |
+| [Mistral for finance](https://kalyan-23.github.io/portfolio/#demo/mistral-finance) | Explore evaluation results and estimate how LoRA rank changes the trainable parameter count. |
+| [RoundCue](https://kalyan-23.github.io/portfolio/#demo/roundcue) | Practice a timed interview answer and compare two recordings locally. |
+| [ResumeIQ](https://kalyan-23.github.io/portfolio/#demo/resumeiq) | Compare skills in a résumé and a job description. |
+| [Godavari Travels](https://kalyan-23.github.io/portfolio/#demo/godavari-travels) | Try reserving the same seat twice. |
+| [Seoul Bike Demand](https://kalyan-23.github.io/portfolio/#demo/seoul-bikes) | Explore hourly demand. |
+| [Text Summarizer](https://kalyan-23.github.io/portfolio/#demo/text-summarizer) | Compare four sentence ranking methods. |
+| [Socio](https://kalyan-23.github.io/portfolio/#demo/socio) | Try a personal collection of bookmarks. |
+| [RetailSense AI](https://kalyan-23.github.io/portfolio/#demo/retailsense) | Filter sample orders and compare sales metrics. |
+
+Press **/** to search by project or skill. Use the arrow keys and Enter to open a result. Each demo has a shareable link.
 
 ## Run locally
 
-Use Node.js 24 and Bash. There are no npm dependencies.
-
-```sh
-npm run dev
-```
-
-Open [localhost:4173](http://localhost:4173). The development server runs on loopback, uses a temporary SQLite database, and disables email delivery and access to the private inbox. Restarting clears local test comments.
+With Node.js 22 or newer, run the following commands. No packages need to be installed.
 
 ```sh
 npm test
+npm run dev
 ```
 
-The tests build the Worker and exercise simulated submissions, access controls, project demos, the assistant and GitHub data handling. They use local fixtures and send no email.
+Open [the local preview](http://127.0.0.1:4173/portfolio/). Local previews never submit comments.
 
-## Design and implementation
+## Implementation
 
-| Area | Implementation |
-| --- | --- |
-| Interface | HTML, CSS and JavaScript modules with local fonts and SVG project art |
-| Portrait | Canvas particles form my initials and return to the original photograph. Reduced motion is supported. |
-| Demos | Modules load on demand. Interactive examples run in the browser. |
-| Backend | A Worker serves the site, caches public GitHub activity and saves comments in D1. |
-| Privacy | The production host authenticates the inbox owner. Visitor submissions, credentials and deployment settings stay out of this repository. |
+The static site runs on GitHub Pages with plain HTML, CSS and JavaScript. The portrait uses a native image between Canvas particle transitions. It supports pausing and reduced motion. Project demos and the portfolio assistant load on demand.
 
-The optional notification integration is disabled locally. Hosting requires a D1 binding named `DB`, the migrations in `drizzle/`, and a trusted authentication gateway that strips client-supplied identity headers. Do not use a static file server for the private inbox or comment endpoint.
+The public client can submit feedback and request public GitHub activity through a separate service. This repository contains no private inbox data or server credentials.
 
-The font licenses and icon credits are in [worker/assets](worker/assets/).
+[Icon credits](icons-license.txt) · [DM Sans license](dm-sans-OFL.txt) · [DM Mono license](dm-mono-OFL.txt)

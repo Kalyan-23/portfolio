@@ -1,0 +1,11 @@
+<svg font-family="Arial,sans-serif" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 408" fill="none">
+<defs><linearGradient id="183571" x1="0%" y1="0%" x2="90%" y2="90%"><stop stop-color="#bbddff"/><stop offset="1" stop-color="#75aeef"/></linearGradient>
+<filter id="f183571" x="-50%" y="-50%" width="210%" height="230%" color-interpolation-filters="sRGB"><feDropShadow dx="2" dy="22" stdDeviation="17" flood-color="#183571" flood-opacity=".32"/><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#183571" flood-opacity=".16"/></filter></defs>
+<rect width="600" height="408" fill="url(#183571)"/>
+<g transform="translate(71,63) rotate(5 227 150)" filter="url(#f183571)"><rect width="458" height="294" rx="22" fill="#f7fbff"/>
+<text x="30" y="51" font-size="25" font-weight="700" letter-spacing="-.7" fill="#143870">Seoul Bike Demand</text>
+<g stroke="#5281b6" stroke-opacity=".22" stroke-dasharray="4 4"><path d="M30 90h394M30 137h394M30 184h394M30 231h394"/></g>
+<g fill="#91baff"><rect x="60" y="221.74" width="73" height="13.26" rx="5"/><rect x="190" y="133.43" width="73" height="101.57" rx="5"/><rect x="321" y="84.71" width="73" height="150.29" rx="5" fill="#2153ff"/></g>
+<g font-family="DM Mono,monospace" text-anchor="middle" font-size="17" fill="#365482"><text x="96" y="264">04:00</text><text x="226" y="264">08:00</text><text x="357" y="264">18:00</text><text x="96" y="209">132.6</text><text x="226" y="121">1,015.7</text><text x="357" y="110" fill="white" font-size="15">1,502.9</text>
+</g>
+</g></svg>

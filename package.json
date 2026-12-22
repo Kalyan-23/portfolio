@@ -2,11 +2,9 @@
   "name": "krishna-kalyan-portfolio",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=24" },
-  "scripts": {
-    "build": "bash scripts/build.sh",
-    "validate": "node scripts/validate-artifact.mjs",
-    "dev": "npm run build && node scripts/dev.mjs",
-    "test": "npm run build && npm run validate && node scripts/test.mjs"
-  }
+  "description": "Krishna Kalyan Allampalli’s interactive software and machine learning portfolio",
+  "homepage": "https://kalyan-23.github.io/portfolio/",
+  "repository": "github:Kalyan-23/portfolio",
+  "engines": { "node": ">=22" },
+  "scripts": { "dev": "node preview.mjs", "test": "node --test portfolio.test.mjs" }
 }

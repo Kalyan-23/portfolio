@@ -1,0 +1,26 @@
+#detail{overscroll-behavior:contain;scrollbar-width:thin;width:min(670px,94vw)}
+#detail h2{letter-spacing:-.045em}
+#detail .dismiss{position:sticky;float:right;top:0;right:0;margin:-.65rem -.65rem 0 .45rem;z-index:2;box-shadow:0 1px 7px #0001}
+#detail .demo label{margin-top:1rem}
+.demo textarea,.demo input:not([type=range]){background:var(--paper);min-height:0;line-height:1.4;padding:.7rem}
+.demo input[type=range]{display:block;margin:0;height:1.45rem;padding:0;accent-color:var(--blue);cursor:pointer}
+.demo label b{font: .92rem var(--mono);color:var(--active)}
+.demo hr{border:0;border-bottom:1px solid var(--line);margin:1.1rem 0 0}
+.demo .choices button{font-weight:700}
+.demo button:disabled{cursor:default;opacity:.48}
+.demo output,#posts{overflow-wrap:anywhere}
+.demo .meter{height:.55rem;border-radius:8px;overflow:hidden;background:var(--line);margin-top:.8rem}
+.demo .meter i{background:var(--blue);height:100%;display:block;transition:width .35s}
+#clock{font:2rem/1.2 var(--mono)}
+#takes>div{margin-top:1rem}#takes audio{margin-top:.35rem;width:100%;display:block}
+.seats{display:grid;grid-template-columns:1fr 1fr .62fr 1fr 1fr;gap:.57rem;max-width:17rem;margin:1.3rem auto}
+.seats button{min-height:38px;border:1px solid var(--line);border-bottom:3px solid var(--line);border-radius:.7rem;background:var(--paper);font-size:.92rem}
+.seats button:nth-child(4n+3){grid-column:4}
+.seats button[aria-pressed=true]{background:var(--blue);border-color:#1234bf;color:white;opacity:1}
+.seats button:disabled[aria-pressed=false]{background:var(--line)}
+.seats button:not(:disabled):hover{border-color:var(--active)}
+#posts>div{margin-top:1rem;border-top:1px solid var(--line)}
+#posts .choices{margin-top:.55rem}
+.bars>div{margin-top:.62rem;font: .87rem var(--mono);color:var(--body);padding:.22rem 0}
+.bars>div:after{content:"";display:block;width:var(--width);height:.4rem;background:linear-gradient(90deg,#2c51fb,#738ffa);border-radius:10px;margin-top:.3rem}
+@media(max-width:540px){#detail h2{font-size:1.72rem}.demo textarea{font-size:1rem}.demo .choices{gap:.5rem}.demo .choices button{min-height:39px}#detail .category{font-size:.75rem}#detail .dismiss{margin:-.3rem -.2rem .25rem .2rem}}

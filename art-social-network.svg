@@ -1,0 +1,15 @@
+<svg font-family="Arial,sans-serif" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 408" fill="none">
+<defs><linearGradient id="8a2355" x1="0%" y1="0%" x2="90%" y2="90%"><stop stop-color="#ffd8e1"/><stop offset="1" stop-color="#f18bba"/></linearGradient>
+<filter id="f8a2355" x="-50%" y="-50%" width="210%" height="230%" color-interpolation-filters="sRGB"><feDropShadow dx="2" dy="22" stdDeviation="17" flood-color="#8a2355" flood-opacity=".32"/><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#8a2355" flood-opacity=".16"/></filter></defs>
+<rect width="600" height="408" fill="url(#8a2355)"/>
+<g transform="translate(120 49) rotate(7 176 164)" filter="url(#f8a2355)">
+<rect width="354" height="319" rx="27" fill="#fff"/>
+<circle cx="48" cy="47" r="23" fill="#ff96bc"/><path fill="#d61f68" d="M41 50c-11-12 8-20 15-12 3 3 2 7-1 9 10 7-3 19-13 12-2-2-3-6-1-9Z"/>
+<text x="87" y="55" font-size="29" fill="#341d31" font-weight="700" letter-spacing="-1">Socio</text>
+<rect x="24" y="87" width="306" height="153" fill="#fecad5" rx="14"/>
+<circle cx="238" cy="136" r="34" fill="#fff1cc"/>
+<path d="M24 198q80-123 185-18t121 25v21q0 14-14 14H38q-14 0-14-14Z" fill="#f27488"/>
+<path d="M79 240q145-148 251-63v49q0 14-14 14Z" fill="#9e366c"/>
+<path d="M41 290 26 276c-10-12 6-23 15-12 9-11 25 0 15 12Z" fill="#e53e7e"/>
+<rect x="74" y="271" width="80" height="8" rx="4" fill="#dfdbe1"/></g>
+<g transform="translate(407 190) rotate(-10)" filter="url(#f8a2355)"><rect width="102" height="104" rx="26" fill="#b92768"/><path d="M31 81V29q0-5 5-5h30q5 0 5 5v52L51 68Z" fill="#fff"/></g></svg>
